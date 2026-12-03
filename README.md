@@ -123,6 +123,15 @@ Fits **1.6L 16-Valve Euro 4 (`75 / 90 / 109 HP`)** engines equipped with the rea
 
 ---
 
+## 🔍 OEM Part Number Cross-Reference & Search Index
+
+For mechanics, tuners, and fabricators searching by OEM part numbers or engine codes:
+- **Engine Codes:** `Volvo D4164T`, `PSA DV6TED4`, `DV6ATED4`, `9HZ`, `9HY`, `9HX`, `9HW`, `Ford G8DA`, `G8DB`, `G8DD`, `HHDA`, `HHDB`, `MTDA`, `Mazda Y601`, `Y6`, `MINI W16D16`, `Bosch EDC16C34`.
+- **Deleted OEM EGR Valve & Cooler Numbers:** `Volvo 36001412`, `36012502`, `31259251`, `PSA 1618.59`, `1618.NR`, `1618.58`, `9646762280`, `9660276280`, `Ford 1439414`, `1497378`, `3M5Q-9D475-AA`, `3M5Q-9F464-BC`, `MINI 11717804950`, `11717804953`, `NRF 48316`.
+- **Deleted OEM EGR Pipe, Collar & Gasket Numbers:** `PSA 1618.61`, `9646996980`, `PSA 9646996880` *(intake collar)*, `Volvo 30711098`, `30711097` *(exhaust gasket)*, `PSA 1618.AW`, `1618.60`, `Ford 1332086`, `1229959`, `3M5Q-9D476-AA`, `MINI 11717804954`, `11717804951`, `Elring 569.360`, `Ajusa 01064400`, `PSA 0361.N3` / `Volvo 30757232` *(intake manifold)*, `PSA 1317.N7` / `Ford 1487881` *(coolant jumper hose)*.
+
+---
+
 ## 📜 License
 
 Released under the [MIT License](LICENSE).
