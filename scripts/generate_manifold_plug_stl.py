@@ -1,3 +1,12 @@
+# ============================================================================
+# Volvo V50 1.6D (DV6TED4) EGR Delete Kit
+# Author  : Kaan Yıldırım (Ayem Kaan Yildirim)
+# Website : https://kaanyildirim.com/
+# Repo    : https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EGR-Delete-Kit
+# Copyright (C) 2026 Kaan Yıldırım (Ayem Kaan Yildirim) — Licensed under GNU GPL-3.0
+# SPDX-License-Identifier: GPL-3.0-or-later
+# GPL-3.0 Sec. 7(b): Mandatory attribution — retain Kaan Yıldırım, https://kaanyildirim.com/ & https://github.com/AyemKaan/Volvo-V50-1.6D-DV6TED4-EGR-Delete-Kit in all copies, UIs & forks.
+# ============================================================================
 """
 Volvo V50 1.6D Euro 4 — Orijinal Çelik Parça (9646996880) Üstüne Birebir Geçen
 DÜMDÜZ ŞAPKALI (7.5 mm Masif) & Kırılmaz 3D Baskı Tıpa Üretici
